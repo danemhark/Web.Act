@@ -48,3 +48,4 @@ C:\WebPRog\Web.Midterm\Web.Act\obj\Debug\net8.0\refint\Web.Act.dll
 C:\WebPRog\Web.Midterm\Web.Act\obj\Debug\net8.0\Web.Act.pdb
 C:\WebPRog\Web.Midterm\Web.Act\obj\Debug\net8.0\Web.Act.genruntimeconfig.cache
 C:\WebPRog\Web.Midterm\Web.Act\obj\Debug\net8.0\ref\Web.Act.dll
+C:\WebPRog\Web.Midterm\Web.Act\obj\Debug\net8.0\Web.Act.sourcelink.json
