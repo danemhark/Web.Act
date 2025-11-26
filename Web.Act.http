@@ -1,0 +1,6 @@
+@Web.Act_HostAddress = http://localhost:5089
+
+GET {{Web.Act_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
